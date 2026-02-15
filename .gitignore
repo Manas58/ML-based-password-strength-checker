@@ -1,0 +1,15 @@
+#ignore virtual environment
+pass-checker/
+
+#ignore model files
+model/password_model.pkl
+
+#ignore log files
+logs/
+
+#ignore processed data 
+data/processed/dataset.csv
+
+#ignore cache files
+__pycache__/
+*.pyc

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Dark mode toggle -->
+    <label class="switch">
+        <input type="checkbox" id="darkToggle">
+        <span class="slider"></span>
+    </label>
+
+    <h1>Password Strength Checker</h1>
+
+    <!-- Password input -->
+    <div class="password-container">
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Enter password"
+        >
+
+        <span
+            class="eye-icon"
+            onclick="togglePasswordVisibility()"
+        >
+
+            <!-- eye open -->
+            <svg id="eyeOpen"
+                xmlns="http://www.w3.org/2000/svg"
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round">
+
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/>
+                <circle cx="12" cy="12" r="3"/>
+
+            </svg>
+
+
+            <!-- eye closed -->
+            <svg id="eyeClosed"
+                xmlns="http://www.w3.org/2000/svg"
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                style="display:none">
+
+                <path d="M17.94 17.94A10.94 10.94 0 0 1 12 20C5 20 1 12 1 12
+                        a21.77 21.77 0 0 1 5.06-7.94"/>
+
+                <path d="M22.94 11.06A21.77 21.77 0 0 0 12 4
+                        c-1.79 0-3.48.5-4.94 1.38"/>
+
+                <line x1="1" y1="1" x2="23" y2="23"/>
+
+            </svg>
+
+        </span>
+
+    </div>
+
+    <button onclick="checkPassword()">
+        Check
+    </button>
+
+    <!-- Meter -->
+    <div class="meter">
+        <div id="meter-bar"></div>
+    </div>
+
+    <!-- Results -->
+    <h2 id="strength"></h2>
+    <p id="score"></p>
+    <p id="entropy"></p>
+    <p id="crack_time"></p>
+
+</div>
+
+<script src="/static/js/script.js"></script>
+
+</body>
+</html>
